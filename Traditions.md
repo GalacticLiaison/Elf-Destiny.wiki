@@ -1,22 +1,8 @@
 Elf / Elven / Fey
 
-# Cultural Pillars
-Heritage: Fey
+There are various traditions available to you, the Lord Ruler, that allow you to shape the Elven people as you wish. These can be discovered through [[Expeditions|https://github.com/GalacticLiaison/Elf-Destiny/wiki/Expeditions]] or by performing a **Blessing Ritual**. Not all of the following traditions are actually implemented, but are planned.
 
-Language: High Elven
-
-Aesthetics:
-
-Martial Custom: Men Only
-
-Ethos: Spiritual
-
-# Ancient Elven Traditions
-There are two ways to forge the culture of the Elves to your liking. The first is through re-discovering ancient Elven traditions that have been lost to time. As you do more Expeditions you may encounter trials and If you pass them you may be given a special event where you may pick a new culture tradition from a random selection.
-
-Will you lead the new Elves of this world to be a harmonious people focused on bringing enlightenment and forging friendships with the Humans OR Will they be a primal tribe of cannibal overlords who enslave the Humans....?
-
-THE CHOICE IS YOURS REALM LORD!
+# List of Traditions
 
 ## The Old Ways
 This culture is ancient and mysterious, looking to the past for guidance. It knows that there are secrets to be found in the past, and that the old ways are often the best ways.
