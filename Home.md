@@ -6,7 +6,7 @@ At the beginning of civilization, Elves and Humans travelled from another realm 
 Their future rests on your shoulders; Will you rise to the occasion, or follow in the footsteps of your forgotten ancestors?
 
 # Humble Origins
-Your adventure begins with the visit of a self-proclaim "Archeologist" - whatever that means. She claims to have found ruins belonging to the mythical Elven people, and needs your help to fund an expedition to uncover the secrets buried there.
+Your adventure begins with the visit of a self-proclaimed "Archeologist" - whatever that means. She claims to have found ruins belonging to the mythical Elven people, and needs your help to fund an expedition to uncover the secrets buried there.
 
 This unlocks the new Activity type, **[[Expeditions|https://github.com/GalacticLiaison/Elf-Destiny/wiki/Expeditions]]**. Your initial visit will be to an ancient site hidden deep within the Swiss Alps, but after that? Who knows how many remnants of Elvish society have lied under our noses this entire time?
 
