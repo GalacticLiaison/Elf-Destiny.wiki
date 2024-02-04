@@ -8,7 +8,7 @@ Their future rests on your shoulders; Will you rise to the occasion, or follow i
 # Humble Origins
 Your adventure begins with the visit of a self-proclaim "Archeologist" - whatever that means. She claims to have found ruins belonging to the mythical Elven people, and needs your help to fund an expedition to uncover the secrets buried there.
 
-This unlocks the new Activity type, **Expedition**. Your initial visit will be to an ancient site hidden deep within the Swiss Alps, but after that? Who knows how many remnants of Elvish society have lied under our noses this entire time?
+This unlocks the new Activity type, **[[Expeditions|https://github.com/GalacticLiaison/Elf-Destiny/wiki/Expeditions]]**. Your initial visit will be to an ancient site hidden deep within the Swiss Alps, but after that? Who knows how many remnants of Elvish society have lied under our noses this entire time?
 
 During these expeditions you will undergo trials and tribulations; whether that be defeating an ancient marble statue in combat or out witting an eruditic automaton in chess, the treasures that they protect are surely worth the effort.
 
